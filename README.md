@@ -148,6 +148,5 @@ Model disimpan dalam format `.pkl` menggunakan Joblib dan ditempatkan di folder 
 ## 👨‍💻 Repository
 
 Source code aplikasi:
-https://github.com/RifkyPasya/employee-attrition-app
 
 https://github.com/RifkyPasya/employee-attrition-app
