@@ -120,4 +120,34 @@ Buka alamat lokal yang ditampilkan oleh terminal Vite, biasanya:
 http://localhost:5173
 ```
 
-**Catatan:** Backend harus
+**Catatan:** Backend harus tetap berjalan selama frontend digunakan agar fitur prediksi dapat berfungsi.
+
+## 🤖 Model Machine Learning
+
+Aplikasi menggunakan algoritma **Logistic Regression** yang telah melalui proses preprocessing dan hyperparameter tuning.
+
+Ringkasan hasil evaluasi model:
+
+| Metrik | Hasil |
+|---|---:|
+| Accuracy | 74,49% |
+| Precision (Yes) | 33% |
+| Recall (Yes) | 60% |
+| F1-Score (Yes) | 43% |
+
+Model disimpan dalam format `.pkl` menggunakan Joblib dan ditempatkan di folder `backend`.
+
+## 🔍 Fitur Aplikasi
+
+- Dashboard ringkasan data karyawan.
+- Visualisasi distribusi status pengunduran diri.
+- Informasi dan evaluasi model Machine Learning.
+- Prediksi kemungkinan pengunduran diri karyawan.
+- Informasi tingkat risiko pengunduran diri.
+
+## 👨‍💻 Repository
+
+Source code aplikasi:
+https://github.com/RifkyPasya/employee-attrition-app
+
+https://github.com/RifkyPasya/employee-attrition-app
