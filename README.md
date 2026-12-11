@@ -1,44 +1,123 @@
-# employee-attrition-app
+# Employee Attrition Prediction App
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplikasi prediksi pengunduran diri karyawan (*Employee Attrition Prediction*) menggunakan Machine Learning. Aplikasi ini dibuat untuk membantu menganalisis data karyawan dan memprediksi kemungkinan seorang karyawan mengundurkan diri.
 
-## Recommended IDE Setup
+## 🛠️ Teknologi yang Digunakan
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+**Frontend:**
+- Vue.js 3
+- Vite
+- JavaScript
 
-## Recommended Browser Setup
+**Backend:**
+- Python
+- Flask
+- Flask-CORS
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+**Machine Learning:**
+- Scikit-learn
+- Pandas
+- Joblib
+- Logistic Regression
 
-## Customize configuration
+## 📁 Struktur Proyek
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+```text
+employee-attrition-app/
+├── backend/
+│   ├── app.py
+│   ├── employee_attrition_model.pkl
+│   └── requirements.txt
+├── public/
+├── src/
+│   ├── components/
+│   ├── router/
+│   └── views/
+├── package.json
+├── package-lock.json
+├── index.html
+└── README.md
+```
 
-## Project Setup
+## ⚙️ Instalasi dan Menjalankan Aplikasi
 
-```sh
+### 1. Persiapan
+
+Pastikan perangkat sudah memiliki:
+- [Node.js](https://nodejs.org/)
+- [Python](https://www.python.org/)
+- [Git](https://git-scm.com/)
+
+### 2. Clone Repository
+
+```bash
+git clone https://github.com/RifkyPasya/employee-attrition-app.git
+```
+
+Masuk ke folder proyek:
+
+```bash
+cd employee-attrition-app
+```
+
+### 3. Menjalankan Backend
+
+Buka terminal pertama dan masuk ke folder backend:
+
+```bash
+cd backend
+```
+
+Buat virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Aktifkan virtual environment (Windows PowerShell):
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Instal library yang dibutuhkan:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Jalankan backend:
+
+```bash
+python app.py
+```
+
+Backend akan berjalan di:
+
+```text
+http://127.0.0.1:5000
+```
+
+### 4. Menjalankan Frontend
+
+Buka terminal kedua di folder utama proyek `employee-attrition-app`.
+
+Instal dependensi frontend:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Jalankan aplikasi:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Buka alamat lokal yang ditampilkan oleh terminal Vite, biasanya:
 
-```sh
-npm run build
+```text
+http://localhost:5173
 ```
 
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+**Catatan:** Backend harus
